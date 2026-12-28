@@ -1,0 +1,6 @@
+{
+  "name": "OpenDrive 3D",
+  "description": "A realistic open-world 3D driving simulator featuring the BMW M4 Competition G82 across scenic mountain passes, dense forests, alpine lakes, and rolling green meadows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
